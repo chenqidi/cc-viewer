@@ -1,3 +1,5 @@
+
+
 # CC Viewer
 
 一个用于查看 Claude Code 生成的 JSONL 日志文件的桌面应用程序。
@@ -30,7 +32,7 @@ CC Viewer 是一个基于 Tauri 的桌面应用，专门用于查看和分析 Cl
 
 1. **克隆项目**
 ```bash
-git clone <repository-url>
+git clone https://github.com/chenqidi/cc-viewer.git
 cd cc-viewer
 ```
 
